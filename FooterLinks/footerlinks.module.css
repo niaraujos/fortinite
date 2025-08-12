@@ -1,0 +1,23 @@
+.footer_links {
+  display: flex;
+}
+.footer_links_column {
+  flex: 1;
+
+  & h2 {
+    font-weight: 700;
+    font-size: 1.35rem;
+    letter-spacing: -0.01875rem;
+    margin: 1rem 0;
+    color: #ffffff;
+    line-height: 100%;
+  }
+
+  & ul li {
+    padding-block: 0.375rem;
+    font-weight: 400;
+    line-height: 150%;
+    font-size: 0.875rem;
+    letter-spacing: 0.02em;
+  }
+}
